@@ -1,5 +1,6 @@
 <template>
   <div id="app">
+    <!-- Main App -->
     <router-view/>
   </div>
 </template>
